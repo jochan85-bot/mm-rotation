@@ -1416,6 +1416,19 @@
    "source": "https://www.sec.gov/Archives/edgar/data/1174610/000117461026001260/f46765d1.htm",
    "filed": "2026-11-23",
    "owner_override": false
+  },
+  {
+   "key": "proshares ultra lyte proshares ultra ncld",
+   "ticker": "",
+   "name": "ProShares Ultra LYTE ProShares Ultra NCLD",
+   "issuer": "ProShares",
+   "leverage": "2x",
+   "rule": "a",
+   "reason": "2배 — +3배 아님",
+   "found": "2026-12-05",
+   "source": "https://www.sec.gov/Archives/edgar/data/1174610/000117461026001271/f46803d1.htm",
+   "filed": "2026-11-30",
+   "owner_override": false
   }
  ]
 }
