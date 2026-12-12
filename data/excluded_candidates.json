@@ -1429,6 +1429,58 @@
    "source": "https://www.sec.gov/Archives/edgar/data/1174610/000117461026001271/f46803d1.htm",
    "filed": "2026-11-30",
    "owner_override": false
+  },
+  {
+   "key": "proshares ultra msci brazil capped",
+   "ticker": "",
+   "name": "ProShares Ultra MSCI Brazil Capped",
+   "issuer": "ProShares",
+   "leverage": "2x",
+   "rule": "a",
+   "reason": "2배 — +3배 아님",
+   "found": "2026-12-12",
+   "source": "https://www.sec.gov/Archives/edgar/data/1174610/000117461026001277/f46896d1.htm",
+   "filed": "2026-12-09",
+   "owner_override": false
+  },
+  {
+   "key": "proshares ultra nasdaq cloud computing",
+   "ticker": "",
+   "name": "ProShares Ultra Nasdaq Cloud Computing",
+   "issuer": "ProShares",
+   "leverage": "2x",
+   "rule": "a",
+   "reason": "2배 — +3배 아님",
+   "found": "2026-12-12",
+   "source": "https://www.sec.gov/Archives/edgar/data/1174610/000117461026001277/f46896d1.htm",
+   "filed": "2026-12-09",
+   "owner_override": false
+  },
+  {
+   "key": "proshares ultrashort msci brazil capped",
+   "ticker": "",
+   "name": "ProShares UltraShort MSCI Brazil Capped",
+   "issuer": "ProShares",
+   "leverage": "-2x",
+   "rule": "a",
+   "reason": "인버스(-2배) — 롱 +3배 아님",
+   "found": "2026-12-12",
+   "source": "https://www.sec.gov/Archives/edgar/data/1174610/000117461026001277/f46896d1.htm",
+   "filed": "2026-12-09",
+   "owner_override": false
+  },
+  {
+   "key": "proshares ultrashort smallcap600",
+   "ticker": "",
+   "name": "ProShares UltraShort SmallCap600",
+   "issuer": "ProShares",
+   "leverage": "-2x",
+   "rule": "a",
+   "reason": "인버스(-2배) — 롱 +3배 아님",
+   "found": "2026-12-12",
+   "source": "https://www.sec.gov/Archives/edgar/data/1174610/000117461026001277/f46896d1.htm",
+   "filed": "2026-12-09",
+   "owner_override": false
   }
  ]
 }
