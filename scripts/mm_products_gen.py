@@ -10,7 +10,7 @@
                 + data/products_cache/facts_collected.json (collect_facts.py 가 발행사 1차 자료에서 수집한 보수·상장일·이력)
                 + data/products_cache/split_check_result.json (분할 공시 대조)
   2) data/products_manual.yaml 의 수작업 보강값이 있으면 덮어쓴다(우선)
-  3) feature_text: `claude -p --model claude-sonnet-5-5 --tools ""` (도구 없음, stdin 프롬프트)로 종목별 생성.
+  3) feature_text: `claude -p --model claude-sonnet-5-6 --tools ""` (도구 없음, stdin 프롬프트)로 종목별 생성.
      사실 필드만 입력. 금지 표현(FORBIDDEN) 정규식 검출 → 최대 3회 재생성 → 그래도 실패하면 "[생성 실패: 금지 표현 검출]".
      캐시 data/products_cache/<TICKER>.json — 입력 해시가 같으면 재호출하지 않는다(실패 건은 다음 실행에서 재시도).
   4) data/products.yaml 기록(안정된 키 순서). 못 찾은 값은 "[부재] 사유" 문자열(추정 금지).
@@ -24,7 +24,7 @@ ROOT = os.path.expanduser('~/mm_rotation')
 DATA = f'{ROOT}/data'
 CACHE = f'{DATA}/products_cache'
 OUT = f'{DATA}/products.yaml'
-MODEL = 'claude-sonnet-5-5'
+MODEL = 'claude-sonnet-5-6'
 PROMPT_VERSION = 'v1'
 CHECKED = '2026-10-09'
 ABS = '[부재]'
@@ -72,7 +72,7 @@ SCHEMA_DOC = """\
 #     structural_risk[]         '사실'만: {fact, source_url}
 #     sources[]                 출처 URL 목록
 #     checked                   확인일 YYYY-MM-DD
-#     feature_text              특징 2~3줄 (claude-sonnet-5-5 생성; 금지어 검증 통과분만)
+#     feature_text              특징 2~3줄 (claude-sonnet-5-6 생성; 금지어 검증 통과분만)
 #   못 찾은 값은 "[부재] 사유" 문자열 — 추정하지 않는다.
 #   생성 메타 data/products_cache/_gen_stats.json (금지어 검출·재생성 통계)
 # =====================================================================================================
